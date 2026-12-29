@@ -1,0 +1,107 @@
+{
+  "dataset": "espana-mercadillos-open-data",
+  "version": "2026.12.29",
+  "generated_at": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "homepage": "https://mercadillohoy.com/",
+  "counts": {
+    "total_publicables": 4800,
+    "ccaa": 19,
+    "provincias": 52,
+    "con_horario_semanal": 1677,
+    "por_categoria": {
+      "mercadillo_callejero": 3089,
+      "mercado_municipal": 931,
+      "feria_temporal": 756,
+      "rastro_segunda_mano": 24
+    }
+  },
+  "por_ccaa": [
+    [
+      "Andalucía",
+      1106
+    ],
+    [
+      "Catalunya",
+      698
+    ],
+    [
+      "Comunitat Valenciana",
+      656
+    ],
+    [
+      "Castilla y León",
+      413
+    ],
+    [
+      "Galicia",
+      350
+    ],
+    [
+      "Comunidad de Madrid",
+      309
+    ],
+    [
+      "Aragón",
+      264
+    ],
+    [
+      "La Rioja",
+      168
+    ],
+    [
+      "Castilla-La Mancha",
+      148
+    ],
+    [
+      "Extremadura",
+      145
+    ],
+    [
+      "Illes Balears",
+      103
+    ],
+    [
+      "Comunidad Foral de Navarra",
+      96
+    ],
+    [
+      "País Vasco",
+      85
+    ],
+    [
+      "Canarias",
+      75
+    ],
+    [
+      "Asturias",
+      65
+    ],
+    [
+      "Región de Murcia",
+      62
+    ],
+    [
+      "Cantabria",
+      42
+    ],
+    [
+      "Ciudad Autónoma de Ceuta",
+      8
+    ],
+    [
+      "Ciudad Autónoma de Melilla",
+      7
+    ]
+  ],
+  "files": {
+    "data/espana-mercadillos.csv": {
+      "bytes": 3231092,
+      "sha256": "84bb70b43dab743c8d2bb6505f05c02066b88ecca4c5ccb278485a80b83bba2e"
+    },
+    "data/espana-mercadillos.geojson": {
+      "bytes": 5003514,
+      "sha256": "2a49cc97226a4984aaa91383abe94ac54b3586cb8c7c7617a353dc07606bdcf6"
+    }
+  }
+}

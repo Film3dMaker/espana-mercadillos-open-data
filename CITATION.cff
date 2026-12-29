@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Si utilizas este dataset, cítalo con los metadatos siguientes."
+type: dataset
+title: "MercadilloHoy — Dataset abierto de mercadillos y mercados de abastos de España"
+version: "2026.12.29"
+date-released: "2026-12-29"
+authors:
+  - name: "NexoShape"
+    website: "https://nexoshape.tech"
+url: "https://mercadillohoy.com/"
+repository-code: "https://github.com/Film3dMaker/espana-mercadillos-open-data"
+license: "CC-BY-4.0"
+keywords:
+  - mercadillos
+  - mercados municipales
+  - España
+  - datos abiertos
+  - open data
+  - GeoJSON
+  - datos.madrid.es
+abstract: >-
+  Dataset abierto y geocodificado de 4.800 mercadillos semanales, mercados municipales
+  de abastos, ferias temporales y rastros de España cubriendo las 19 comunidades y
+  ciudades autónomas y las 52 provincias, con trazabilidad a portales oficiales de
+  datos abiertos.

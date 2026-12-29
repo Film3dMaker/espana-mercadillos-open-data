@@ -1,0 +1,55 @@
+{
+  "profile": "data-package",
+  "name": "espana-mercadillos-open-data",
+  "title": "MercadilloHoy — Dataset abierto de mercadillos y mercados de abastos de España",
+  "version": "2026.12.29",
+  "homepage": "https://mercadillohoy.com/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "NexoShape",
+      "role": "publisher",
+      "path": "https://nexoshape.tech"
+    }
+  ],
+  "keywords": [
+    "mercadillos",
+    "mercados-municipales",
+    "espana",
+    "datos-abiertos",
+    "open-data",
+    "geojson"
+  ],
+  "resources": [
+    {
+      "name": "espana-mercadillos-csv",
+      "path": "data/espana-mercadillos.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "4.800 mercadillos, mercados de abastos, ferias temporales y rastros de España (19 CCAA, 52 provincias) con coordenadas y fuente oficial."
+    },
+    {
+      "name": "espana-mercadillos-geojson",
+      "path": "data/espana-mercadillos.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "description": "FeatureCollection GeoJSON (RFC 7946) de 4.800 ubicaciones en España."
+    },
+    {
+      "name": "resumen",
+      "path": "data/resumen.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "description": "Resumen estadístico por CCAA/categoría y hashes SHA-256."
+    }
+  ]
+}
