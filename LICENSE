@@ -12,3 +12,19 @@ atribuciones de los portales públicos originales citados en cada registro
 (`fuente_nombre` y `fuente_url`).
 
 Texto legal completo: https://creativecommons.org/licenses/by/4.0/legalcode.es
+
+Condiciones RISP (Ley 37/2007) y ausencia de respaldo institucional:
+- Los registros reutilizados de administraciones públicas españolas conservan
+  su procedencia exacta en los campos `fuente_nombre` y `fuente_url` y se
+  reutilizan respetando la Ley 37/2007 de reutilización de la información del
+  sector público (RISP) y los avisos legales de cada portal (entre ellos
+  datos.madrid.es CC BY 4.0, Dades Obertes Catalunya, Junta de Andalucía,
+  Generalitat Valenciana, Junta de Castilla y León y Open Data Aragón).
+- Los datos originales no han sido desnaturalizados; las transformaciones
+  realizadas por NexoShape consisten en normalización de esquema,
+  geocodificación/verificación espacial y estandarización de horarios.
+- Aislamiento ODbL: ningún registro procede de OpenStreetMap; los mapas base
+  de la web se mantienen estrictamente separados del dataset.
+- Sin respaldo oficial: esta compilación es una iniciativa cívica independiente
+  de NexoShape y no implica patrocinio, apoyo ni vinculación institucional con
+  ninguna administración pública citada.

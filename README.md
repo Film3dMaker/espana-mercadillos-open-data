@@ -101,6 +101,9 @@ Cada registro preserva su origen exacto en `fuente_nombre` y `fuente_url`, inclu
 
 Compilación publicada bajo **Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**. Ver [LICENSE](LICENSE).
 
+- **Reutilización de datos públicos (Ley 37/2007 — RISP):** cada registro preserva la fuente oficial en `fuente_nombre` y `fuente_url`. Las modificaciones de NexoShape se limitan a normalización de esquema, validación de coordenadas y estandarización de horarios, sin desnaturalizar el sentido de la información original.
+- **Aislamiento ODbL y no respaldo:** este dataset no contiene registros de OpenStreetMap (`ODbL`) ni implica respaldo, patrocinio o afiliación con ninguna administración pública citada.
+
 Si reutilizas este dataset en investigación, periodismo de datos o aplicaciones cívicas, cita:
 
 > NexoShape (2026). *MercadilloHoy — Dataset abierto de mercadillos y mercados de abastos de España (v1.0.0)*. Zenodo. https://doi.org/10.5281/zenodo.25837916 · Directorio interactivo: https://mercadillohoy.com/
