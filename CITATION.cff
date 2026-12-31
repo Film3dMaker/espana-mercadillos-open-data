@@ -2,11 +2,11 @@ cff-version: 1.2.0
 message: "Si utilizas este dataset, cítalo con los metadatos siguientes."
 type: dataset
 title: "MercadilloHoy — Dataset abierto de mercadillos y mercados de abastos de España"
-version: "2026.12.29"
-date-released: "2026-12-29"
+version: "1.0.0"
+date-released: "2026-12-31"
 authors:
   - name: "NexoShape"
-    website: "https://nexoshape.tech"
+    website: "https://nexoshape.com"
 url: "https://mercadillohoy.com/"
 repository-code: "https://github.com/Film3dMaker/espana-mercadillos-open-data"
 license: "CC-BY-4.0"
