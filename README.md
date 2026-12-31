@@ -1,5 +1,6 @@
 # Mercadillos y Mercados de Abastos de España — Dataset Abierto (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837916.svg)](https://doi.org/10.5281/zenodo.25837916)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Directorio interactivo](https://img.shields.io/badge/Mapa_en_vivo-mercadillohoy.com-1b4332)](https://mercadillohoy.com/)
 
@@ -10,6 +11,9 @@ Dataset abierto, geocodificado y auditado de **4.800 mercadillos semanales, merc
 - **Abiertos hoy en España:** [https://mercadillohoy.com/espana/hoy/](https://mercadillohoy.com/espana/hoy/)
 - **Mercados municipales de abastos:** [https://mercadillohoy.com/espana/mercados-municipales/](https://mercadillohoy.com/espana/mercados-municipales/)
 - **Guía de Madrid (datos abiertos Ayuntamiento de Madrid):** [https://mercadillohoy.com/guia-madrid/](https://mercadillohoy.com/guia-madrid/)
+- **Zenodo Archival DOI:** [https://doi.org/10.5281/zenodo.25837916](https://doi.org/10.5281/zenodo.25837916)
+- **Kaggle Dataset:** [https://www.kaggle.com/datasets/nexoshape/spain-street-and-municipal-markets-2026](https://www.kaggle.com/datasets/nexoshape/spain-street-and-municipal-markets-2026)
+- **Hugging Face Dataset:** [https://huggingface.co/datasets/film3dmaker/espana-mercadillos-open-data](https://huggingface.co/datasets/film3dmaker/espana-mercadillos-open-data)
 
 > **English summary:** Open, geocoded dataset of **4,800 street markets, municipal food markets, seasonal fairs, and flea markets across Spain** (all 19 autonomous communities & 52 provinces), compiled from official regional and municipal open-data portals under CC BY 4.0. Live directory: [mercadillohoy.com](https://mercadillohoy.com/).
 
@@ -99,6 +103,6 @@ Compilación publicada bajo **Creative Commons Atribución 4.0 Internacional (CC
 
 Si reutilizas este dataset en investigación, periodismo de datos o aplicaciones cívicas, cita:
 
-> NexoShape (2026). *MercadilloHoy — Dataset abierto de mercadillos y mercados de abastos de España (v2026.12.29)*. Disponible en https://mercadillohoy.com/
+> NexoShape (2026). *MercadilloHoy — Dataset abierto de mercadillos y mercados de abastos de España (v1.0.0)*. Zenodo. https://doi.org/10.5281/zenodo.25837916 · Directorio interactivo: https://mercadillohoy.com/
 
 Correcciones o altas de mercados: [https://mercadillohoy.com/contacto/](https://mercadillohoy.com/contacto/).
